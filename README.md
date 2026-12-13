@@ -1,4 +1,4 @@
-# Flag-bisect
+# flag bisect
 
 [![CI](https://github.com/victrvondoom/Flag-bisect/actions/workflows/ci.yml/badge.svg)](https://github.com/victrvondoom/Flag-bisect/actions/workflows/ci.yml)
 ![Flagsmith](https://img.shields.io/badge/Flagsmith-self--hosted-4f46e5)
